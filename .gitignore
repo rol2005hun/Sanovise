@@ -37,10 +37,3 @@ landing/.idea
 landing/.env
 landing/.env.*
 landing/!.env.example
-
-# SERVER IGNORES
-server/node_modules
-server/package-lock.json
-server/.env
-server/.cache
-server/dist

@@ -13,12 +13,20 @@
   "author": "ranzak",
   "license": "ISC",
   "dependencies": {
-    "@nuxtjs/i18n": "^10.1.0",
-    "nuxt": "^4.1.2",
-    "vue": "^3.5.22",
-    "vue-router": "^4.5.1"
+    "@nuxtjs/i18n": "^10.8.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "sass": "^1.93.2"
+    "sass": "^2.3.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "@parcel/watcher@2.6.0": true
+  },
+  "overrides": {
+    "minimatch": "^11.0.22",
+    "tar": "^8.2.0"
   }
 }
