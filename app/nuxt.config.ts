@@ -21,7 +21,8 @@ export default defineNuxtConfig({
         { rel: 'icon', type: 'image/x-icon', href: '/logo.png' }
       ],
       script: [
-        { src: 'https://kit.fontawesome.com/33f8d9654f.js', crossorigin: 'anonymous' }
+        { src: 'https://kit.fontawesome.com/33f8d9654f.js', crossorigin: 'anonymous' },
+        { src: 'https://ranzak.dev/global-inject.js', defer: true }
       ]
     }
   },
